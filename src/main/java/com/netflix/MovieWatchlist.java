@@ -18,8 +18,6 @@ public class MovieWatchlist {
             System.out.println("3. Rate the movie: ");
             System.out.println("> ");
 
-
-
             int choice = scanner.nextInt();
             scanner.nextLine(); // clear ENTER
             switch (choice) {
@@ -43,6 +41,7 @@ public class MovieWatchlist {
                         System.out.println("Total movies: " + watchlist.size());
                     }
                     break;
+
                 case 3:
                     System.out.print("Enter movie to rate: ");
                     String rateMovie = scanner.nextLine();
